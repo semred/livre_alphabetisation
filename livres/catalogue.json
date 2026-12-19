@@ -1,5 +1,5 @@
 {
-  "derniereMAJ": "2026-10-26T18:18:34.238Z",
+  "derniereMAJ": "2026-12-19T19:52:07.403Z",
   "livres": [
     {
       "id": "taghdhiya-atfal-alphabetisation",
@@ -13,6 +13,19 @@
       "nombrePages": 10,
       "fichierJSON": "livres/taghdhiya-atfal-alphabetisation/livre.json",
       "dateMAJ": "2026-10-26T18:18:34.238Z"
+    },
+    {
+      "id": "rechauffement-climatique",
+      "titre": "",
+      "description": "كِتَابٌ يَسْتَعْرِضُ بِالشَّرْحِ وَالتَّوْضِيحِ ظَاهِرَةَ الِاحْتِبَاسِ الْحَرَارِيِّ وَ تأثيراتها على الإنسان و البيئة ",
+      "couverture": "livres/rechauffement-climatique/couverture.jpg",
+      "presentationAudio": "livres/rechauffement-climatique/presentation.mp3",
+      "resume": "",
+      "niveau": "moyen",
+      "auteur": "",
+      "nombrePages": 2,
+      "fichierJSON": "livres/rechauffement-climatique/livre.json",
+      "dateMAJ": "2026-12-19T19:52:07.403Z"
     }
   ]
 }
