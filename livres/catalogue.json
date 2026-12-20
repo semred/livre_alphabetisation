@@ -1,5 +1,5 @@
 {
-  "derniereMAJ": "2026-12-19T23:10:28.327Z",
+  "derniereMAJ": "2026-12-20T22:14:41.214Z",
   "livres": [
     {
       "id": "taghdhiya-atfal-alphabetisation",
@@ -13,7 +13,7 @@
       "auteur": "فريق التأليف",
       "nombrePages": 10,
       "fichierJSON": "livres/taghdhiya-atfal-alphabetisation/livre.json",
-      "dateMAJ": "2026-12-19T23:10:28.327Z"
+      "dateMAJ": "2026-12-20T22:14:41.214Z"
     },
     {
       "id": "rechauffement-climatique",
